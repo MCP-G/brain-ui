@@ -1,0 +1,31 @@
+{
+  "name": "brain-ui",
+  "version": "1.0.0",
+  "private": true,
+  "description": "See your Obsidian vault as a dashboard: decisions, open questions, to-dos and people. Local, no dependencies.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "demo": "node src/demo.ts",
+    "start": "node src/server.ts",
+    "build": "node src/build.ts",
+    "test": "node --test test/*.test.ts"
+  },
+  "license": "MIT",
+  "author": "MCP-G",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MCP-G/brain-ui.git"
+  },
+  "keywords": [
+    "obsidian",
+    "second-brain",
+    "pkm",
+    "dashboard",
+    "decision-log",
+    "markdown",
+    "local-first"
+  ]
+}

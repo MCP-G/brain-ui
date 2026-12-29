@@ -1,0 +1,4 @@
+# The built page holds everything in your vault; never commit it
+dist/
+node_modules/
+.DS_Store
